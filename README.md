@@ -1,6 +1,6 @@
 # Amazon India Sales Dashboard
 
-**Student:** [Chintan Lilachand Gujar]  
+**Student:** Chintan Lilachand Gujar 
 **Tool used:** Microsoft Excel
 
 ## 1. Project Overview
@@ -68,13 +68,9 @@ Open the Excel workbook in the `dashboard/` folder and go to the `Dashboard` she
 ## Repository Structure
 ```text
 amazon-india-sales-dashboard/
+├── Amazon_Sales_Data_India.xlsx
+├── Amazon_Sales_Data_India_Dashboard.xlsx  
+├── dashboard.png
 ├── README.md
-├── data/
-│   └── Amazon_Sales_Data_India_Original.xlsx
-├── dashboard/
-│   └── Amazon_Sales_Data_India.xlsx
-└── screenshots/
-    ├── dashboard.png
-    └── dashboard.pdf
+└── dashboard.pdf
 ```
-
