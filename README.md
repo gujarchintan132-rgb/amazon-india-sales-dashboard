@@ -1,6 +1,6 @@
 # Amazon India Sales Dashboard
 
-**Student:** [Add your name]  
+**Student:** [Chintan Lilachand Gujar]  
 **Tool used:** Microsoft Excel
 
 ## 1. Project Overview
