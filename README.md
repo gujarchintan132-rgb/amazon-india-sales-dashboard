@@ -61,7 +61,6 @@ Open the Excel workbook in the `dashboard/` folder and go to the `Dashboard` she
 amazon-india-sales-dashboard/
 ├── Amazon_Sales_Data_India.xlsx
 ├── Amazon_Sales_Data_India_Dashboard.xlsx  
-├── dashboard.png
-├── README.md
-└── dashboard.pdf
+├── Dashboard.png
+└── README.md 
 ```
